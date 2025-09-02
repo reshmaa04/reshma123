@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Page</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:20px; background:#f9f9f9;}
+    .container {max-width: 800px; margin:auto; background:#fff; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    img {width:100%; border-radius:10px;}
+    h2 {margin:10px 0;}
+    .price {color:#e63946; font-size:22px; font-weight:bold;}
+    .btn {background:#0077cc; color:#fff; border:none; padding:10px 20px; border-radius:5px; cursor:pointer;}
+    .btn:hover {background:#005fa3;}
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <img src="https://via.placeholder.com/500x400" alt="Product">
+  <h2>Stylish Sneakers</h2>
+  <p class="price">$79.99</p>
+  <p>Comfortable sneakers perfect for daily wear. Durable, breathable, and stylish.</p>
+  <label>Quantity: <input type="number" id="qty" value="1" min="1"></label><br><br>
+  <button class="btn" onclick="addToCart()">Add to Cart</button>
+</div>
+
+<script>
+  function addToCart(){
+    let qty=document.getElementById("qty").value;
+    alert(qty+" Stylish Sneakers added to cart!");
+  }
+</script>
+
+</body>
+</html>
